@@ -5,6 +5,8 @@ Esta información es válida tanto para usuarios de la App Android (https://play
 # Opción 1: Solicítalo manualmente enviando un email
 Puedes enviar un email a gdpr@scienceforchange.eu indicando que deseas borrar tu cuenta de OdourCollect, e indicando también si deseas eliminar tus observaciones aportadas a la comunidad (tus observaciones son muy importantes para el bién común y todo el mundo agradecerá si las dejas, pero conservas tu derecho a eliminarlas si así lo quieres). Para que podamos verificar tu identidad, asegúrate de enviar el email desde la misma dirección de correo que está asociada a tu cuenta de OdourCollect.
 
+También puedes solicitarnos que borremos datos específicos sin eliminar tu cuenta, tales como tu edad o tu género.
+
 # Opción 2: Elimina tu cuenta y tus datos desde la aplicación
 
 Si lo prefieres, puedes eliminar tu cuenta y tus datos automáticamente desde la web o la App de OdourCollect.
